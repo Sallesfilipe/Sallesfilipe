@@ -1,6 +1,6 @@
 # Olá! Sou Filipe Rodrigues 👋
 
-### Profissional de Tecnologia da Informação
+### Tecnologia da Informação | Sistemas | Dados | Integrações
 
 Tenho mais de 15 anos de experiência na área de Tecnologia da Informação, atuando em diferentes frentes, incluindo sistemas empresariais, suporte técnico, análise de processos, implantação de ERP, integração de sistemas, automação e Business Intelligence.
 
