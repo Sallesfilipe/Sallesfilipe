@@ -35,6 +35,8 @@ Solução de integração e automação de processos empresariais, conectando ER
 
 **Destaques:** arquitetura modular, idempotência, tratamento de erros e testes automatizados.
 
+[📢 Veja a apresentação do projeto no LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7536846561738285056/)
+
 #### 📊 Business Intelligence e Análise de Dados
 Desenvolvimento de consultas SQL, indicadores e dashboards para análise de informações empresariais e apoio à tomada de decisão.
 
