@@ -26,10 +26,13 @@ Automação do processo de leitura e validação de XML de notas fiscais, associ
 
 [Ver demonstração no LinkedIn](https://www.linkedin.com/posts/filipe22salles_automaaexaeto-erp-nfe-share-7536812959025590272-nYQ3/)
 
-#### 🔄 Integração Pipefy + TOTVS RM
-Automação do processo de admissão de funcionários, integrando informações do Pipefy ao TOTVS RM por meio de webhooks e serviços SOAP.
+#### #### 🔄 [Integração Pipefy, ERP e Google Agenda](https://github.com/Sallesfilipe/IntegracaoPipefy)
 
-**Tecnologias:** JavaScript, Node.js, APIs, Webhooks e SOAP.
+Solução de integração e automação de processos empresariais, conectando ERP, Pipefy e Google Agenda. Inclui sincronização de funcionários, gerenciamento de aniversários, criação de eventos, convidados, reserva de salas e automação de fluxos de admissão e contas a pagar.
+
+**Tecnologias:** Node.js, APIs REST, Webhooks, Google Calendar API, Docker e testes automatizados.
+
+**Destaques:** arquitetura modular, idempotência, tratamento de erros e 56 testes automatizados.
 
 #### 📊 Business Intelligence e Análise de Dados
 Desenvolvimento de consultas SQL, indicadores e dashboards para análise de informações empresariais e apoio à tomada de decisão.
