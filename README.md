@@ -25,7 +25,7 @@ Automação do processo de leitura e validação de XML de notas fiscais, associ
 
 **Tecnologias:** Python, Flask, Docker e XML.
 
-[Ver demonstração no LinkedIn](https://www.linkedin.com/posts/filipe22salles_automaaexaeto-erp-nfe-share-7536812959025590272-nYQ3/)
+[📢 Veja a apresentação do projeto no LinkedIn](https://www.linkedin.com/posts/filipe22salles_automaaexaeto-erp-nfe-share-7536812959025590272-nYQ3/)
 
 #### 🔄 [Integração Pipefy, ERP e Google Agenda](https://github.com/Sallesfilipe/IntegracaoPipefy)
 
