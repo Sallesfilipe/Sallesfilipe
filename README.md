@@ -17,23 +17,23 @@ Minha atuação combina conhecimentos técnicos e visão de negócio, permitindo
 - **Infraestrutura e ferramentas:** Linux, Docker, Git e GitHub.
 - **Gestão e processos:** Scrum, ITIL e melhoria contínua.
 
-#### 🚀 Projetos em destaque
+### 🚀 Projetos em destaque
 
-📄 Integração de NF-e com ERP
+#### 📄 [Integração de NF-e com ERP](https://github.com/Sallesfilipe/IntegracaoNF-ERP)
 
 Automação do processo de leitura e validação de XML de notas fiscais, associação de produtos, rateio por centro de custo e integração com ERP.
 
-Tecnologias: Python, Flask, Docker e XML.
+**Tecnologias:** Python, Flask, Docker e XML.
 
-Ver demonstração no LinkedIn
+[Ver demonstração no LinkedIn](https://www.linkedin.com/posts/filipe22salles_automaaexaeto-erp-nfe-share-7536812959025590272-nYQ3/)
 
-#### 🔄 Integração Pipefy, ERP e Google Agenda
+#### 🔄 [Integração Pipefy, ERP e Google Agenda](https://github.com/Sallesfilipe/IntegracaoPipefy)
 
 Solução de integração e automação de processos empresariais, conectando ERP, Pipefy e Google Agenda. Inclui sincronização de funcionários, gerenciamento de aniversários, criação de eventos, convidados e reserva de salas.
 
-Tecnologias: Node.js, APIs REST, Webhooks, Google Calendar API e Docker.
+**Tecnologias:** Node.js, APIs REST, Webhooks, Google Calendar API e Docker.
 
-Destaques: arquitetura modular, idempotência, tratamento de erros e testes automatizados.
+**Destaques:** arquitetura modular, idempotência, tratamento de erros e testes automatizados.
 
 #### 📊 Business Intelligence e Análise de Dados
 Desenvolvimento de consultas SQL, indicadores e dashboards para análise de informações empresariais e apoio à tomada de decisão.
