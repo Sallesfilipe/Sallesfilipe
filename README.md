@@ -17,15 +17,38 @@ Minha atuação combina conhecimentos técnicos e visão de negócio, permitindo
 - **Infraestrutura e ferramentas:** Linux, Docker, Git e GitHub.
 - **Gestão e processos:** Scrum, ITIL e melhoria contínua.
 
-### 🚀 Projetos
+### 🚀 Projetos em destaque
 
-Aqui compartilho projetos, estudos e soluções desenvolvidas envolvendo tecnologia, sistemas empresariais, integração de aplicações, automação e análise de dados.
+#### 📄 [Integração de NF-e com ERP](https://github.com/Sallesfilipe/IntegracaoNF-ERP)
+Automação do processo de leitura e validação de XML de notas fiscais, associação de produtos, rateio por centro de custo e integração com ERP.
 
-### 🎓 Formação
+**Tecnologias:** Python, Flask, Docker e XML.
 
-- Tecnologia em Redes de Computadores.
-- Pós-graduação em Ciência de Dados e Inteligência Artificial.
-- Pós-graduação em Gestão da Tecnologia da Informação.
+[Ver demonstração no LinkedIn](https://www.linkedin.com/posts/filipe22salles_automaaexaeto-erp-nfe-share-7536812959025590272-nYQ3/)
+
+#### 🔄 Integração Pipefy + TOTVS RM
+Automação do processo de admissão de funcionários, integrando informações do Pipefy ao TOTVS RM por meio de webhooks e serviços SOAP.
+
+**Tecnologias:** JavaScript, Node.js, APIs, Webhooks e SOAP.
+
+#### 📊 Business Intelligence e Análise de Dados
+Desenvolvimento de consultas SQL, indicadores e dashboards para análise de informações empresariais e apoio à tomada de decisão.
+
+**Tecnologias:** Power BI, SQL, DAX e Excel.
+
+#### ⚙️ Automações e Soluções Empresariais
+Desenvolvimento de soluções para otimização de processos administrativos, integração de sistemas e automatização de tarefas operacionais.
+
+**Tecnologias:** Python, JavaScript e APIs REST.
+
+### 🎓 Formação acadêmica
+
+- **Pós-graduação em Gestão da Tecnologia da Informação** – UNINTER (2025–2026).
+- **Pós-graduação em Ciência de Dados e Inteligência Artificial** – UNINTER (2025–2026).
+- **Tecnologia em Redes de Computadores** – UNINTER.
+- **Técnico em Eletrônica**.
+
+
 
 ### 📫 Contato
 
