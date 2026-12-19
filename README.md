@@ -19,6 +19,8 @@ Minha atuação combina conhecimentos técnicos e visão de negócio, permitindo
 
 ### 🚀 Projetos em destaque
 
+> Os projetos abaixo são reescritas genéricas de soluções que desenvolvi em ambiente real, publicadas com dados fictícios.
+
 #### 📄 [Integração de NF-e com ERP](https://github.com/Sallesfilipe/IntegracaoNF-ERP)
 
 Automação do processo de leitura e validação de XML de notas fiscais, associação de produtos, rateio por centro de custo e integração com ERP.
@@ -37,10 +39,13 @@ Solução de integração e automação de processos empresariais, conectando ER
 
 [📢 Veja a apresentação do projeto no LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7536846561738285056/)
 
-#### 📊 Business Intelligence e Análise de Dados
-Desenvolvimento de consultas SQL, indicadores e dashboards para análise de informações empresariais e apoio à tomada de decisão.
+#### 📊 [BI de Gestão Industrial](https://github.com/Sallesfilipe/BI-Gestao-Industrial)
 
-**Tecnologias:** Power BI, SQL, DAX e Excel.
+Painel de gestão no Power BI cobrindo vendas, margem, financeiro, compras e produção: comparação com o ano anterior, custo unitário histórico, pontualidade de pagamentos, fluxo de caixa e acompanhamento de ordens de produção.
+
+**Tecnologias:** Power BI, DAX, Power Query, SQL e Python (geração da base de demonstração).
+
+**Destaques:** modelo com 29 tabelas e 59 medidas DAX, versionado em formato .pbip (TMDL) e pronto para abrir e atualizar direto do GitHub.
 
 #### ⚙️ Automações e Soluções Empresariais
 Desenvolvimento de soluções para otimização de processos administrativos, integração de sistemas e automatização de tarefas operacionais.
