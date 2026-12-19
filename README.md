@@ -49,6 +49,16 @@ Painel de gestão no Power BI cobrindo vendas, margem, financeiro, compras e pro
 
 [📢 Veja a apresentação do projeto no LinkedIn](https://lnkd.in/p/dtJ22FRF)
 
+#### 💰 [BI de Gestão Financeira](https://github.com/Sallesfilipe/BI-Gestao-Financeira)
+
+Painel financeiro no Power BI para um grupo de três empresas: receitas, custos, despesas, lucro e margem, ROI, ponto de equilíbrio, folha de pagamento e saldos bancários, cada tema com visão realizada (até hoje) e prevista (títulos em aberto).
+
+**Tecnologias:** Power BI, DAX, Power Query e SQL.
+
+**Destaques:** 16 páginas e 175 medidas DAX, indicadores que se atualizam sozinhos com a data de hoje, saldos por conta e aplicação, versionado em formato .pbip (TMDL) com base fictícia gerada por script.
+
+[📢 Veja a apresentação do projeto no LinkedIn](https://lnkd.in/p/dwD6MHky)
+
 #### ⚙️ Automações e Soluções Empresariais
 Desenvolvimento de soluções para otimização de processos administrativos, integração de sistemas e automatização de tarefas operacionais.
 
