@@ -43,9 +43,11 @@ Solução de integração e automação de processos empresariais, conectando ER
 
 Painel de gestão no Power BI cobrindo vendas, margem, financeiro, compras e produção: comparação com o ano anterior, custo unitário histórico, pontualidade de pagamentos, fluxo de caixa e acompanhamento de ordens de produção.
 
-**Tecnologias:** Power BI, DAX, Power Query, SQL e Python (geração da base de demonstração).
+**Tecnologias:** Power BI, DAX, Power Query e SQL.
 
 **Destaques:** modelo com 29 tabelas e 59 medidas DAX, versionado em formato .pbip (TMDL) e pronto para abrir e atualizar direto do GitHub.
+
+[📢 Veja a apresentação do projeto no LinkedIn](https://lnkd.in/p/dtJ22FRF)
 
 #### ⚙️ Automações e Soluções Empresariais
 Desenvolvimento de soluções para otimização de processos administrativos, integração de sistemas e automatização de tarefas operacionais.
